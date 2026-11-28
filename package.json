@@ -1,0 +1,33 @@
+{
+  "name": "easyproxy",
+  "private": true,
+  "version": "2.15.0",
+  "type": "module",
+  "packageManager": "npm@10.9.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node dist/launcher.mjs"
+  },
+  "dependencies": {
+    "@prisma/composer": "0.40.0",
+    "@prisma/composer-prisma-cloud": "0.40.0",
+    "@prisma/orm-postgres": "8.0.0-rc.25",
+    "effect": "4.1.4",
+    "happy-dom": "20.10.6",
+    "pg": "^8.22.0",
+    "undici": "^6.21.3"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "prisma": "8.0.0-rc.35"
+  },
+  "overrides": {
+    "effect": "4.1.4",
+    "@effect/platform-bun": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node-shared": "4.1.4"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
